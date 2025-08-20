@@ -238,6 +238,8 @@ svg.iconss {
     background-image: url(./assets/image/service-img-09-470x675.webp);
     height: 400px;
     color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
     display: flex
 ;
 }
