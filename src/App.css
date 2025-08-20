@@ -1,5 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Rethink Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+ font-family: "Rethink Sans", sans-serif;
+}
+
 .App {
   text-align: center;
+ font-family: "Rethink Sans", sans-serif;
 }
 
 .App-logo {
@@ -28,11 +42,408 @@
   color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+nav.NavBar.navbar.navbar-expand-lg.navbar-light {
+  position: fixed;
+    left: 0px;
+    top: 0;
+    padding: 20px 0px;
+    width: 100%;
+    z-index: 999999999;
+    color: white;
+}
+
+.NavBar {
+  background: transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link-custom {
+  color: white !important;
+  transition: color 0.3s;
+}
+
+.NavBar.scrolled {
+  background: white !important;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.NavBar.scrolled .nav-link-custom {
+  color: black !important;
+}
+
+
+.CartText {
+    background: white;
+    color: black;
+    height: 20px;
+    border-radius: 50%;
+    width: 20px;
+}
+
+button.buttonBanner.btn.btn-light.btn-lg {
+    color: #002efd;
+    font-size: 16px;
+    padding: 13px;
+}
+
+
+button.buttonBanner1.btn.btn-link.btn-lg {
+    color: white;
+    text-decoration: none;
+}
+
+.CartText {
+   background: white;
+    color: black;
+    height: 24px;
+    border-radius: 50%;
+    position: absolute;
+    width: 23px;
+    top: -9px;
+    right: -6px;
+}
+
+svg.cartIcons {
+    font-size: 29px;
+    color: #0d6efd;
+}
+
+svg.navIcon {
+    font-size: 23px;
+    color: #0d6efd;
+}
+
+.overlay {
+  position: relative;
+}
+
+.overlay::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Dark overlay */
+}
+.carousel-indicators {
+  display: none !important;
+}
+.carousel-caption {
+    position: absolute;
+    right: 5% !important;  
+    color: white;
+    z-index: 999;
+    top: 30% !important;
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+    text-align: right !important;
+}
+
+.carousel-caption h3 {
+font-size: 55px;
+}
+
+.carousel-control-next {
+  margin-top: 155px;
+  left: 0 !important;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  cursor: pointer;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.1); /* your custom background */
+  background-size: 50%, 50%; /* shrink the icon inside circle */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+button.buttonBanner.btn.btn-light.btn-lg {
+    color: #002efd;
+    font-size: 16px;
+    padding: 13px;
+}
+
+button.buttonBanner1.btn.btn-link.btn-lg {
+    color: white;
+       font-size: 16px;
+    text-decoration: none;
+}
+
+
+.smallTitle {
+  font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    color: #3870ff;
+    text-transform: uppercase;
+    font-style: normal;
+}
+
+.smallTitle::before {
+      content: '/';
+    display: inline-block;
+}
+
+.smallTitle::after {
+      content: '/';
+    display: inline-block;
+}
+
+.title {
+  font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0;
+    padding-right: 44px;
+    color: #122e50;
+    text-transform: none;
+    font-style: normal;
+}
+
+svg.icons {
+    color: blue;
+    font-size: 23px;
+    margin-right: 10px;
+}
+
+svg.iconss {
+    font-size: 23px;
+    margin-right: 10px;
+    transform: rotate(45deg);
+
+}
+.buttonDesign {
+  font-size: 16px;
+}
+
+.buttonDesign1 {
+  font-size: 16px;
+      text-decoration: none;
+}
+
+.listStyle li {
+  padding: 20px 0px;
+  border-bottom: 1px solid #ddd;
+  color: #122e50;
+}
+
+.cardBackground.card {
+    background-image: url(./assets/image/service-img-09-470x675.webp);
+    height: 400px;
+    color: white;
+    display: flex
+;
+}
+.cardBackground .card-body {
+background-color: #122e5099;
+padding: 29px !important;
+}
+p.cardSubtitle {
+    margin: 0px;
+    padding-left: 5px;
+    text-align: left;
+}
+
+.cardSubtitle::before {
+      content: '/';
+    display: inline-block;
+}
+
+h3.cardTitle {
+    text-align: left;
+    font-size: 30px;
+}
+
+.cardIcons {
+ font-size: 40px;
+    display: flex;
+    align-self: baseline;
+    height: 69%;
+}
+
+.cardIcons svg {
+  align-self: end;
+}
+
+.corporate {
+  text-align: start;
+  border-bottom: 1px solid #DDDDDD;
+  padding: 25px 0px;
+}
+
+.corporate1 {
+  text-align: end;
+  border-bottom: 1px solid #DDDDDD;
+  padding: 25px 0px;
+}
+
+.iconsColor {
+    color: blue;
+    font-size: 40px;
+    background: #f0f2f4;
+    width: fit-content;
+    padding: 15px;
+    border-radius: 14px;
+    display: flex
+;
+margin-bottom: 25px;
+}
+
+.corporate h4 {
+      font-size: 20px;
+    line-height: 20px;
+    margin-bottom: 25px;
+}
+
+.corporate p, .corporate1 p {
+  color: #888888;
+}
+
+.imageCorporate {
+  border-radius: 20px;
+  margin-top: 60px;
+    transform: perspective(100px) rotateY(-3deg);
+    z-index: 1;
+    position: relative;
+}
+
+.ourService {
+  background-color: #122e50;
+  padding: 81px 64px 70px 64px;
+}
+
+.ServiceSetion {
+    display: flex;
+}
+
+.Serviceicon {
+    font-size: 50px;
+    color: #0d6efd;
+    margin-right: 12px;
+}
+
+.ServiceText {
+    color: white;
+    padding-top: 11px;
+    text-align: left;
+}
+
+.ServiceText h4 {
+margin: 0px;
+}
+
+.ServiceText p {
+  color: #c9cfd7;
+}
+
+.colorContainer {
+  background-color: #f0f2f4;
+
+  padding: 30px 30px;
+}
+
+img.rounded.me-3.Consultation {
+    width: 200px;
+    height: 160px;
+}
+
+.project {
+        position: absolute;
+    z-index: 9999999;
+    left: 50%;
+    background: white;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5% 0px;
+    border-radius: 50%;
+    height: 282px;
+    width: 350px;
+}
+
+.project h3 {
+  font-size: 100px;
+  color: #3870ff;
+  line-height: 100px;
+}
+
+.project h3 span {
+  color: transparent;
+    -webkit-text-stroke: 1px #3870ff;
+}
+
+.project p {
+  color: #122e50;
+}
+
+.timeline {
+  position: relative;
+  margin-left: 40px;
+  padding-left: 20px;
+  border-left: 2px dotted #0d6efd; /* Bootstrap primary color */
+}
+
+.timeline-step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.timeline-step .icon {
+  width: 60px;
+  height: 60px;
+  background: #f1f5ff;
+  border-radius: 50%;
+  display: flex;
+  margin-left: -50px;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #0d6efd; /* Bootstrap primary */
+  margin-right: 70px;
+  flex-shrink: 0;
+}
+
+.timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+ul li {
+  margin-bottom: 10px;
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.plan {
+  background-color: #f0f2f4;
+  padding: 10px;
+}
+
+.footer {
+  background-color: #122e50;
+}
+
+.card.text-center.h-100.text-white.rounded-4.colorFooter {
+    background-color: #14355e;
+    padding: 60px;
+    border-radius: 6px !important;
+    border: 1px solid #ffffff1a;
+}
+
+.inputDesign {
+  background: white;
+    padding: 8px;
+    margin: 39px;
+    border-radius: 5px;
 }
