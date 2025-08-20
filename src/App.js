@@ -138,7 +138,7 @@ function App() {
       <Container fluid>
         <Row>
           {cardData.map((card, index) => (
-            <Col md={3} key={index}>
+            <Col md={3} key={index} className='mb-3'>
               <Card className="cardBackground rounded-3 text-center">
                 <Card.Body>
                   <p className="cardSubtitle">{card.id} Management</p>
